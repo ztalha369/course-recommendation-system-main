@@ -1,0 +1,86 @@
+Course Code,Course Name,Description,Prerequisites,Co-requisites,Credit Hours,Semester Offered,Program/Track
+CSC 1101,Calculus and Analytical Geometry,First year calculus and analytical geometry.,,3,Semester 1,BS (AI)
+CSC 1102,English Composition and Comprehension,Foundational English composition and reading comprehension.,,3,Semester 1,BS (AI)
+CSC 1103,Fundamentals of Programming,Core programming concepts and problem solving.,,3,Semester 1,BS (AI)
+CSCL 1103,Lab: Fundamentals of Programming,Practical lab for fundamentals of programming.,,1,Semester 1,BS (AI)
+CSC 1108,Introduction to Computer Science,Overview of computing systems and fundamentals.,,2,Semester 1,BS (AI)
+CSCL 1108,Lab: Introduction to Computer Science,Practical lab for introduction to computer science.,,1,Semester 1,BS (AI)
+CSC 1107,Applied Physics,Applied physics fundamentals for computing.,,2,Semester 1,BS (AI)
+CSCL 1107,Lab: Applied Physics,Practical lab for applied physics.,,1,Semester 1,BS (AI)
+CSC 1208,Object Oriented Programming Techniques,Object-oriented design and programming techniques.,CSC 1103;CSCL 1103,,3,Semester 2,BS (AI)
+CSCL 1208,Lab: Object Oriented Programming Techniques,Practical lab for object-oriented programming techniques.,CSC 1103;CSCL 1103,,1,Semester 2,BS (AI)
+CSC 1206,Probability and Statistics,Probability distributions and statistical analysis.,,3,Semester 2,BS (AI)
+CSC 1207,Digital Logic Design,Boolean algebra and digital logic circuits.,,2,Semester 2,BS (AI)
+CSCL 1207,Lab: Digital Logic Design,Practical lab for digital logic design.,,1,Semester 2,BS (AI)
+CSC 1209,Islamic Studies/ Humanities,Islamic studies or humanities requirement.,,2,Semester 2,BS (AI)
+CSC 1109,Pakistan Studies,History and studies of Pakistan.,,2,Semester 2,BS (AI)
+CSC 2101,Communication and Presentation Skills,Technical and oral communication skills.,CSC 1102,,3,Semester 2,BS (AI)
+CSC 2102,Data Structures and Algorithms,Linear and non-linear data structures and algorithms.,CSC 1208;CSCL 1208,,3,Semester 3,BS (AI)
+CSCL 2102,Lab: Data Structures and Algorithms,Practical lab for data structures and algorithms.,CSC 1208;CSCL 1208,,1,Semester 3,BS (AI)
+CSC 3105,Computer Organization and Assembly Language,Computer architecture and assembly programming.,CSC 1207;CSCL 1207,,2,Semester 3,BS (AI)
+CSCL 3105,Lab: Computer Organization and Assembly Language,Practical lab for COAL.,CSC 1207;CSCL 1207,,1,Semester 3,BS (AI)
+CSC 1201,Discrete Mathematical Structures,Logic set theory relations graphs and combinatorics.,,3,Semester 3,BS (AI)
+CSC 3206,Artificial Intelligence,Search heuristics knowledge and intelligent agents.,CSC 1208;CSCL 1208,,2,Semester 3,BS (AI)
+CSCL 3206,Lab: Artificial Intelligence,Practical lab for artificial intelligence.,CSC 1208;CSCL 1208,,1,Semester 3,BS (AI)
+CSC 1202,Multivariate Calculus,Multivariable functions gradients and multiple integrals.,CSC 1101,,3,Semester 3,BS (AI)
+CSC 1211,Ideology and Constitution of Pakistan,Ideological basis and constitutional framework of Pakistan.,,2,Semester 3,BS (AI)
+CSC 3115,Understanding of Holy Quran-I,Quranic studies part I.,,1,Semester 3,BS (AI)
+CSC 3209,Computer Networks,Network layers routing protocols and transport basics.,,2,Semester 4,BS (AI)
+CSCL 3209,Lab: Computer Networks,Practical lab for computer networks.,,1,Semester 4,BS (AI)
+CSC 2203,Database Systems,Relational databases SQL schema design and transactions.,CSC 2102;CSCL 2102,,3,Semester 4,BS (AI)
+CSCL 2203,Lab: Database Systems,Practical lab for database systems.,CSC 2102;CSCL 2102,,1,Semester 4,BS (AI)
+CSC 3202,Design and Analysis of Algorithms,Algorithm design paradigms dynamic programming and complexity.,CSC 2102;CSCL 2102,,3,Semester 4,BS (AI)
+AIC 2401,Programming for Artificial Intelligence,Python and AI programming workflows.,CSC 3206;CSCL 3206,,2,Semester 4,BS (AI)
+AICL 2401,Lab: Programming for Artificial Intelligence,Practical lab for programming for AI.,CSC 3206;CSCL 3206,,1,Semester 4,BS (AI)
+CSC 2206,Linear Algebra,Vector spaces matrices linear transformations and eigenvalues.,,3,Semester 4,BS (AI)
+AIC-EL1,AI Elective - I,AI domain elective course.,,3,Semester 4,Domain Elective
+CSC 3215,Understanding of Holy Quran-II,Quranic studies part II.,,1,Semester 4,BS (AI)
+CSC 3107,Operating Systems,Process scheduling concurrency memory and file systems.,,2,Semester 5,BS (AI)
+CSCL 3107,Lab: Operating Systems,Practical lab for operating systems.,,1,Semester 5,BS (AI)
+AIC 3501,Artificial Neural Networks,Perceptrons backpropagation and neural network training.,AIC 2401;AICL 2401,,2,Semester 5,BS (AI)
+AICL 3501,Lab: Artificial Neural Networks,Practical lab for artificial neural networks.,AIC 2401;AICL 2401,,1,Semester 5,BS (AI)
+AIC 3503,Machine Learning,Supervised and unsupervised machine learning models.,AIC 2401;AICL 2401,,2,Semester 5,BS (AI)
+AICL 3503,Lab: Machine Learning,Practical lab for machine learning.,AIC 2401;AICL 2401,,1,Semester 5,BS (AI)
+AIC 3502,Knowledge Representation and Reasoning,Logic ontologies rule-based systems and inference.,AIC 2401;AICL 2401,,3,Semester 5,BS (AI)
+AIC-EL2,AI Elective - II,AI domain elective course.,,3,Semester 5,Domain Elective
+CSC 3111,Entrepreneurship,Venture creation business modeling and entrepreneurship.,,2,Semester 5,BS (AI)
+CSC 1205,Technical and Business Writing,Technical reports proposals and business documentation.,CSC 1102,,3,Semester 6,BS (AI)
+AIC 3605,Computer Vision,Image processing feature extraction and visual recognition.,AIC 3501;AICL 3501,,2,Semester 6,BS (AI)
+AICL 3605,Lab: Computer Vision,Practical lab for computer vision.,AIC 3501;AICL 3501,,1,Semester 6,BS (AI)
+UE-1,University Elective - I,University elective course.,,2,Semester 6,University Elective
+CSC 3109,Software Engineering,Software engineering processes design and testing.,,3,Semester 6,BS (AI)
+AIC-EL3,AI Elective - III,AI domain elective course.,,3,Semester 6,Domain Elective
+CSC 3110,Community Service,Community engagement and social service.,,1,Semester 6,BS (AI)
+CSC 4107,Information Security,Cryptography security principles and cyber defense.,,2,Semester 7,BS (AI)
+CSCL 4107,Lab: Information Security,Practical lab for information security.,,1,Semester 7,BS (AI)
+CSC 4109,Professional Practices,Computing ethics legal aspects and professional practice.,,2,Semester 7,BS (AI)
+AIC-EL4,AI Elective - IV,AI domain elective course.,,3,Semester 7,Domain Elective
+AIC-EL5,AI Elective - V,AI domain elective course.,,3,Semester 7,Domain Elective
+AIC 4707,Final Year Project - I,Capstone research and system development part I.,,3,Semester 7,BS (AI)
+AIC-EL6,AI Elective - VI,AI domain elective course.,,3,Semester 7,Domain Elective
+AIC 4807,Final Year Project-II,Capstone implementation evaluation and defense part II.,AIC 4707,,3,Semester 8,BS (AI)
+AIC-EL7,AI Elective - VII,AI domain elective course.,,3,Semester 8,Domain Elective
+CSC 4106,Parallel and Distributed Computing,Parallel algorithms concurrency and distributed systems.,CSC 3107;CSCL 3107,,3,Semester 8,BS (AI)
+UE-2,University Elective - II,University elective course.,,2,Semester 8,University Elective
+AIC 4701,Advanced Statistics,Advanced statistical inference and modeling.,,3,Domain Elective,Domain Elective
+AIC 4706,Theory of Automata and Formal Languages,Automata grammars regular and context-free languages.,,3,Domain Elective,Domain Elective
+AIC 4802,Data Mining,Pattern discovery clustering classification and mining.,,3,Domain Elective,Domain Elective
+AIC 4702,Deep Learning,Deep architectures CNNs RNNs and modern training.,,3,Domain Elective,Domain Elective
+AIC 4805,Speech Processing,Speech signals acoustic modeling and recognition.,,3,Domain Elective,Domain Elective
+AIC 4804,Reinforcement Learning,MDPs policy gradients Q-learning and control.,,3,Domain Elective,Domain Elective
+AIC 4803,Fuzzy Systems,Fuzzy logic fuzzy sets and approximate reasoning.,,3,Domain Elective,Domain Elective
+AIC 4703,Evolutionary Computing,Genetic algorithms evolutionary strategies and optimization.,,3,Domain Elective,Domain Elective
+AIC 4705,Swarm Intelligence,Particle swarm ant colony and collective intelligence.,,3,Domain Elective,Domain Elective
+AIC 4816,Agent-Based Modeling,Multi-agent simulation and autonomous agents.,,3,Domain Elective,Domain Elective
+AIC 4704,Knowledge-Based Systems,Rule engines ontologies and expert knowledge systems.,,3,Domain Elective,Domain Elective
+AIC 4814,Numerical Computing,Numerical methods approximation and scientific computing.,,3,Domain Elective,Domain Elective
+AIC 4712,Game Artificial Intelligence,Game search pathfinding decision trees and NPC AI.,,3,Domain Elective,Domain Elective
+AIC 4815,Virtual and Augmented Reality,3D environments VR AR interaction and rendering.,,3,Domain Elective,Domain Elective
+AIC 4715,Web Programming with Django,Full-stack web development using Django.,,3,Domain Elective,Domain Elective
+AIC 4713,Mobile Application Development,Mobile app architecture and UI development.,,3,Domain Elective,Domain Elective
+AIC 4811,Digital Image and Video Processing,Image filtering transforms video coding and analysis.,,3,Domain Elective,Domain Elective
+AIC 4812,Generative AI,Generative models VAEs GANs diffusion and LLMs.,,3,Domain Elective,Domain Elective
+AIC 4711,Big Data Analytics,Large-scale data processing and analytics pipelines.,,3,Domain Elective,Domain Elective
+AIC 4813,HCI and Computer Graphics,Human-computer interaction and graphics fundamentals.,,3,Domain Elective,Domain Elective
+AIC 4714,Natural Language Processing,Text processing sequence models and language understanding.,,3,Domain Elective,Domain Elective
+AIC 4716,Embedded Systems,Microcontrollers hardware interfacing and embedded control.,,3,Domain Elective,Domain Elective
