@@ -1,164 +1,70 @@
-# Course Recommendation Expert System 🎓
+# 📘 BS (AI) Course Registration Advisor — SZABIST University
 
-[![Python Version](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.22.0%2B-red)](https://streamlit.io/)
-[![Experta](https://img.shields.io/badge/Experta-2.0.0%2B-green)](https://experta.readthedocs.io/)
+A Knowledge Representation and Reasoning (KRR) rule-based expert system built with **Python**, **Experta**, and **Streamlit** to automate and validate semester course registration for the **Bachelor of Science in Artificial Intelligence (BS AI)** program at **SZABIST University** (aligned with the *SZABIST Student Handbook 2026–27*).
 
-An intelligent course recommendation system built using Python and the Experta library. The system uses a rule-based expert system to recommend university courses based on student information and academic policies.
+---
 
-## 🌟 Features
+## 🎯 Key Features
 
-- **Intelligent Course Recommendations**
-  - Rule-based expert system using Experta
-  - Support for prerequisites and co-requisites
-  - Credit hour limits based on CGPA
-  - Semester and track-based filtering
-  - Detailed explanations for recommendations
+- **Rule-Based Inference Engine (`experta`):** Uses forward-chaining production rules (`@Rule` and `Fact` assertions) to evaluate student academic records against university policies.
+- **SZABIST Student Handbook 2026–27 Policy Enforcement:**
+  - **Academic Probation (`CGPA < 1.75`):** Enforces reduced `N - 2` course load (maximum **12 credit hours / 4 courses**).
+  - **Warning Standing (`1.75 <= CGPA < 2.00`):** Caps load at **15 credit hours** while flagging the **2.00 CGPA** degree completion requirement.
+  - **Good Standing (`CGPA >= 2.00`):** Standard semester ceiling of **18 credit hours (6 courses)**.
+  - **Additional Course Rule (`CGPA >= 3.00`):** Supports Program Manager approval for **1 extra course** (up to **21 credit hours**).
+  - **Summer Remedial Session:** Enforces the **maximum 3 courses / 8 credit hours** remedial limit without affecting probation status.
+  - **Failed (`F`) Course Priority:** Automatically prioritizes previously failed courses for mandatory retake before recommending new courses.
+  - **FYP Eligibility Check:** Verifies completion of at least **90 credit hours** before allowing Final Year Project registration.
+- **Prerequisite & Co-requisite Validation:** Ensures all prerequisite courses are passed and lab/theory co-requisites are either passed or registered concurrently.
+- **Interactive UI & CSV Export:** Displays course codes alongside full course titles, provides transparent rule-based explanations for every recommended or restricted course, and exports the final study plan to CSV.
 
-- **Multiple Interfaces**
-  - Modern Streamlit web application
-  - Command-line interface
-  - Knowledge base editor for course management
+---
 
-- **Smart Features**
-  - Transparent reasoning for recommendations
-  - Detailed course analysis
-  - Export recommendations to CSV
-  - Test case support
-  - Comprehensive error handling
+## 🏗️ Project Structure
 
-## 📋 Project Structure
+- `data/CE_Cloud.csv` — BS (AI) curriculum knowledge base (85 courses)
+- `src/app.py` — Experta KRR engine + Streamlit web interface
+- `requirements.txt` — Python dependencies
+- `.gitignore` — Ignored local environment and cache files
+- `README.md` — Project documentation
 
-```
-prj/
-├── src/                           # Source code directory
-│   ├── Docs/                      # Documentation in src
-│   ├── app.py                     # Main application file (27KB)
-│   ├── knowledge_base_editor.py   # Knowledge base editor (5.8KB)
-│   ├── CE_Cloud.csv              # Cloud data file
-│   └── inference_engine.py        # Inference engine implementation (12KB)
-│
-├── docs/                          # Documentation directory
-│   ├── setup_guide.md            # Setup instructions (3.4KB)
-│   └── course_recommendation_report.pdf  # Project report (346KB)
-│
-├── demo/                          # Demo directory
-│   └── 2025-04-09_22-35-18.mkv   # Demo video (16MB)
-│
-├── tests/                         # Test directory
-│   └── course_advisor_test_cases.txt  # Test cases (4.4KB)
-│
-├── data/                          # Data directory
-│   └── CE_Cloud.csv              # Data file (4.1KB)
-│
-├── README.md                      # Project readme (3.9KB)
-├── LICENSE                        # License file (1.1KB)
-├── requirements.txt               # Main dependencies
-├── requirements-test.txt          # Test dependencies
-├── .gitignore                    # Git ignore file
-├── inference                      # Empty inference file
-├── __pycache__/                  # Python cache directory
-└── venv/                         # Virtual environment directory
-```
+---
 
-## 🚀 Quick Start
+## ⚙️ Installation & Setup
 
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/yourusername/course-recommendation-system.git
-   cd course-recommendation-system
-   ```
+1. Clone the repository:
 
-2. **Create a Virtual Environment**
-   ```bash
-   # Windows
-   python -m venv venv
-   venv\Scripts\activate
+    git clone https://github.com/<your-username>/<your-repo-name>.git
+    cd <your-repo-name>
 
-   # Linux/Mac
-   python3 -m venv venv
-   source venv/bin/activate
-   ```
+2. Create and activate a virtual environment (optional):
 
-3. **Install Dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
+    python -m venv venv
+    venv\Scripts\activate
 
-4. **Run the System**
-   ```bash
-   # Web Interface
-   streamlit run app.py
+3. Install dependencies:
 
-   # Command Line Interface
-   python inference_engine.py
-   ```
+    pip install -r requirements.txt
 
-## 💻 Usage
+4. Run the Streamlit application:
 
-### Web Interface
-1. Start the Streamlit app:
-   ```bash
-   streamlit run app.py
-   ```
-2. Open your browser at `http://localhost:8501`
-3. Enter your:
-   - CGPA
-   - Current semester
-   - Passed courses
-   - Failed courses
-4. Get personalized course recommendations
+    streamlit run src/app.py
 
-### Command Line Interface
-```bash
-python inference_engine.py --cgpa 3.2 --semester Fall --passed MAT111,CSE014
-```
+---
 
-### Knowledge Base Editor
-```bash
-python kb_editor.py
-```
+## 🧠 KRR Architecture Overview
 
-## 🧪 Testing
+- **Facts (`StudentInfo`, `Course`):** Represent student CGPA, current semester, session type (`Regular` vs. `Summer`), passed courses, failed courses, and curriculum metadata.
+- **Production Rules (`CourseRecommendationSystem`):**
+  - `apply_szabist_handbook_policy`: Determines academic standing, maximum credit hours, and course count ceilings.
+  - `recommend_courses`: Evaluates repeat priority, track eligibility, semester offering, FYP credit thresholds, prerequisites, co-requisites, and credit caps.
+- **Explainability Module:** Logs structured justification (`recommended` vs. `restricted`) for every course in the catalog so students and advisors can audit every decision.
 
-Run the test suite:
-```bash
-pip install -r requirements-test.txt
-pytest
-```
+---
 
-## 📚 Documentation
+## 🛠️ Tech Stack
 
-- [Setup Guide](docs/setup_guide.md)
-- [API Documentation](docs/api.md)
-- [User Guide](docs/user_guide.md)
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👥 Authors
-
-- Mohamed Yasser
-- Ahmed Hanny
-- Islam Ali
-  
-
-## 🙏 Acknowledgments
-
-- Experta library for expert system implementation
-- Streamlit for the web interface
-- AIU for course data and requirements
-
-## 📞 Support
-
-For support, please open an issue in the GitHub repository or contact the maintainers. 
+- **Language:** Python 3
+- **Expert System / KRR Engine:** `experta`
+- **Web Interface:** `streamlit`
+- **Data Processing:** `pandas`
