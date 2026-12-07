@@ -4,6 +4,14 @@ A Knowledge Representation and Reasoning (KRR) rule-based expert system built wi
 
 ---
 
+## 👨‍💻 Author
+
+- **Name:** Talha Zubair
+- **Program:** Bachelor of Science in Artificial Intelligence (BS AI)
+- **Institution:** SZABIST University, Karachi Campus
+
+---
+
 ## 🎯 Key Features
 
 - **Rule-Based Inference Engine (`experta`):** Uses forward-chaining production rules (`@Rule` and `Fact` assertions) to evaluate student academic records against university policies.
