@@ -232,28 +232,50 @@ st.markdown("""
         font-size: 1.65rem !important;
     }
 
-    /* Tabs Styling */
+    /* Fix Tab Labels Contrast (Active & Inactive) */
     button[data-baseweb="tab"] {
+        background-color: transparent !important;
+        color: #475569 !important;
         font-weight: 600 !important;
         font-size: 0.95rem !important;
-        color: #334155 !important;
+        opacity: 1 !important;
+    }
+    button[data-baseweb="tab"] * {
+        opacity: 1 !important;
     }
     button[data-baseweb="tab"][aria-selected="true"] {
         color: #002147 !important;
+        font-weight: 700 !important;
         border-bottom-color: #D4AF37 !important;
     }
 
-    /* Expander Cards */
+    /* Fix Expander Header Bar & Text Contrast */
     div[data-testid="stExpander"] {
-        background-color: #FFFFFF;
-        border: 1px solid #DCE4EE;
-        border-radius: 10px;
-        margin-bottom: 0.6rem;
-        box-shadow: 0 3px 8px rgba(0, 33, 71, 0.04);
+        background-color: #FFFFFF !important;
+        border: 1px solid #CBD5E1 !important;
+        border-radius: 10px !important;
+        margin-bottom: 0.65rem !important;
+        box-shadow: 0 3px 8px rgba(0, 33, 71, 0.05) !important;
+        overflow: hidden !important;
     }
-    div[data-testid="stExpander"] summary {
-        font-weight: 600;
-        color: #002147;
+    div[data-testid="stExpander"] summary,
+    div[data-testid="stExpander"] summary:hover,
+    div[data-testid="stExpander"] summary:focus,
+    div[data-testid="stExpander"] details summary {
+        background-color: #F8FAFC !important;
+        background-image: none !important;
+        color: #002147 !important;
+        font-weight: 700 !important;
+        opacity: 1 !important;
+    }
+    div[data-testid="stExpander"] summary * {
+        color: #002147 !important;
+        background: transparent !important;
+        opacity: 1 !important;
+    }
+    div[data-testid="stExpander"] [data-testid="stExpanderDetails"] {
+        background-color: #FFFFFF !important;
+        color: #1A202C !important;
     }
 
     /* Download Button */
