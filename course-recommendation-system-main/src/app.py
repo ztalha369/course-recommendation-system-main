@@ -233,20 +233,33 @@ st.markdown("""
     }
 
     /* Fix Tab Labels Contrast (Active & Inactive) */
-    button[data-baseweb="tab"] {
+    div[data-baseweb="tab-list"] {
         background-color: transparent !important;
-        color: #475569 !important;
+        border-bottom: 1px solid #CBD5E1 !important;
+        gap: 0.5rem !important;
+    }
+    button[data-baseweb="tab"],
+    button[data-baseweb="tab"] p,
+    button[data-baseweb="tab"] span,
+    button[data-baseweb="tab"] div {
+        background-color: transparent !important;
+        color: #1E293B !important;
         font-weight: 600 !important;
         font-size: 0.95rem !important;
         opacity: 1 !important;
+        -webkit-text-fill-color: #1E293B !important;
     }
-    button[data-baseweb="tab"] * {
-        opacity: 1 !important;
-    }
-    button[data-baseweb="tab"][aria-selected="true"] {
+    button[data-baseweb="tab"][aria-selected="true"],
+    button[data-baseweb="tab"][aria-selected="true"] p,
+    button[data-baseweb="tab"][aria-selected="true"] span,
+    button[data-baseweb="tab"][aria-selected="true"] div {
         color: #002147 !important;
         font-weight: 700 !important;
-        border-bottom-color: #D4AF37 !important;
+        -webkit-text-fill-color: #002147 !important;
+    }
+    div[data-baseweb="tab-highlight"] {
+        background-color: #D4AF37 !important;
+        height: 3px !important;
     }
 
     /* Fix Expander Header Bar & Text Contrast */
